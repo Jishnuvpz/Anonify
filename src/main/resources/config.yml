@@ -1,0 +1,8 @@
+# ----------------------------------------------------
+# Anonify Configuration
+# ----------------------------------------------------
+
+# Should the plugin hide the name of the victim if the VICTIM is invisible when they die?
+# If false, only the invisible killer's name is hidden.
+# If true, both invisible killers AND invisible victims will have their names obfuscated.
+hide-invisible-victims: false

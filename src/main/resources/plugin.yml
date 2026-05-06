@@ -1,0 +1,6 @@
+name: Anonify
+version: '${version}'
+
+main: me.jishnu.anonify.Anonify
+api-version: '1.21'
+load: POSTWORLD
